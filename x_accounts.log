@@ -1,0 +1,132 @@
+2025-08-20 23:34:07,910 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:34:11,478 - INFO - Creating account: user_2z1iwcke
+2025-08-20 23:34:12,792 - INFO - Starting full signup process for blwvwdnm@guerrillamailblock.com
+2025-08-20 23:34:13,159 - INFO - Guest token obtained successfully
+2025-08-20 23:34:13,633 - INFO - Signup flow started successfully
+2025-08-20 23:34:13,894 - ERROR - Failed to submit signup data: 400
+2025-08-20 23:34:13,894 - ERROR - Failed to create account: user_2z1iwcke
+2025-08-20 23:34:13,896 - INFO - Account data saved: user_2z1iwcke
+2025-08-20 23:36:58,087 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:36:58,092 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:37:28,804 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:38:19,299 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:38:19,299 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:38:39,980 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:38:39,982 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:39:12,487 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:39:12,489 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:40:50,020 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:41:31,354 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:41:33,630 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:41:34,187 - INFO - API connectivity test passed
+2025-08-20 23:41:41,717 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:41:45,737 - INFO - Manual account added: 
+2025-08-20 23:44:21,117 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:45:05,813 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:45:05,814 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:45:05,814 - INFO - Session setup with proxy: 45.158.61.63
+2025-08-20 23:45:41,586 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:45:41,586 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:45:41,586 - INFO - Session setup with proxy: 45.158.61.63
+2025-08-20 23:47:06,626 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:47:16,492 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:47:19,074 - INFO - Starting mass creation: 10 accounts
+2025-08-20 23:47:19,074 - INFO - Processing batch 1/2 (5 accounts)
+2025-08-20 23:47:19,074 - INFO - Starting batch creation: 5 accounts with 3 workers
+2025-08-20 23:47:19,075 - INFO - Creating account #0
+2025-08-20 23:47:19,075 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:47:19,654 - INFO - Account #0 template created: user_byr2duxm_0
+2025-08-20 23:47:21,884 - INFO - Creating account #1
+2025-08-20 23:47:21,884 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:47:22,435 - INFO - Account #1 template created: user_oe4aw2wn_1
+2025-08-20 23:47:24,624 - INFO - Creating account #2
+2025-08-20 23:47:24,624 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:47:25,157 - INFO - Account #2 template created: user_8ar276ov_2
+2025-08-20 23:47:26,391 - INFO - Creating account #3
+2025-08-20 23:47:26,391 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:47:26,936 - INFO - Account #3 template created: user_ym3ddc31_3
+2025-08-20 23:47:27,798 - INFO - Creating account #4
+2025-08-20 23:47:27,798 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:47:28,327 - INFO - Account #4 template created: user_8r5sj2ef_4
+2025-08-20 23:47:28,962 - INFO - Batch 1 completed: 5 accounts
+2025-08-20 23:47:28,963 - INFO - Waiting 34s before next batch...
+2025-08-20 23:48:02,963 - INFO - Processing batch 2/2 (5 accounts)
+2025-08-20 23:48:02,963 - INFO - Starting batch creation: 5 accounts with 3 workers
+2025-08-20 23:48:02,965 - INFO - Creating account #0
+2025-08-20 23:48:02,966 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:48:03,497 - INFO - Account #0 template created: user_j8c73rdp_0
+2025-08-20 23:48:05,897 - INFO - Creating account #1
+2025-08-20 23:48:05,897 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:48:06,429 - INFO - Account #1 template created: user_cyk3il7s_1
+2025-08-20 23:48:07,369 - INFO - Creating account #2
+2025-08-20 23:48:07,369 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:48:07,914 - INFO - Account #2 template created: user_e5is3frv_2
+2025-08-20 23:48:08,666 - INFO - Creating account #3
+2025-08-20 23:48:08,667 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:48:09,218 - INFO - Account #3 template created: user_cpuy02sp_3
+2025-08-20 23:48:10,548 - INFO - Creating account #4
+2025-08-20 23:48:10,549 - INFO - Session created with proxy: 45.158.61.63:46130
+2025-08-20 23:48:11,089 - INFO - Account #4 template created: user_zqywes08_4
+2025-08-20 23:48:13,338 - INFO - Batch 2 completed: 5 accounts
+2025-08-20 23:48:13,340 - INFO - Mass creation completed: 10 successful, 0 failed
+2025-08-20 23:52:37,227 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:54:48,482 - INFO - Starting mass creation: 10 accounts
+2025-08-20 23:54:48,482 - INFO - Processing batch 1/2 (5 accounts)
+2025-08-20 23:54:48,482 - INFO - Starting batch creation: 5 accounts with 3 workers
+2025-08-20 23:54:48,482 - INFO - Creating account #0
+2025-08-20 23:54:48,482 - INFO - Attempting full API creation for user_3506tcez_0
+2025-08-20 23:54:48,483 - INFO - Creating account: user_3506tcez_0
+2025-08-20 23:54:48,864 - INFO - Guest token obtained successfully
+2025-08-20 23:54:48,864 - ERROR - Error creating account user_3506tcez_0: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:48,864 - WARNING - API creation failed for user_3506tcez_0: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:48,865 - INFO - Account #0 template created: user_3506tcez_0
+2025-08-20 23:54:49,777 - INFO - Creating account #1
+2025-08-20 23:54:49,777 - INFO - Attempting full API creation for user_45qp5gid_1
+2025-08-20 23:54:49,777 - INFO - Creating account: user_45qp5gid_1
+2025-08-20 23:54:50,137 - INFO - Guest token obtained successfully
+2025-08-20 23:54:50,137 - ERROR - Error creating account user_45qp5gid_1: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:50,137 - WARNING - API creation failed for user_45qp5gid_1: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:50,138 - INFO - Account #1 template created: user_45qp5gid_1
+2025-08-20 23:54:52,538 - INFO - Creating account #2
+2025-08-20 23:54:52,538 - INFO - Attempting full API creation for user_bg8f189v_2
+2025-08-20 23:54:52,538 - INFO - Creating account: user_bg8f189v_2
+2025-08-20 23:54:52,895 - INFO - Guest token obtained successfully
+2025-08-20 23:54:52,895 - ERROR - Error creating account user_bg8f189v_2: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:52,896 - WARNING - API creation failed for user_bg8f189v_2: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:52,896 - INFO - Account #2 template created: user_bg8f189v_2
+2025-08-20 23:54:53,629 - INFO - Creating account #3
+2025-08-20 23:54:53,629 - INFO - Attempting full API creation for user_gwgwmupe_3
+2025-08-20 23:54:53,629 - INFO - Creating account: user_gwgwmupe_3
+2025-08-20 23:54:53,986 - INFO - Guest token obtained successfully
+2025-08-20 23:54:53,986 - ERROR - Error creating account user_gwgwmupe_3: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:53,986 - WARNING - API creation failed for user_gwgwmupe_3: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:53,987 - INFO - Account #3 template created: user_gwgwmupe_3
+2025-08-20 23:54:56,509 - INFO - Creating account #4
+2025-08-20 23:54:56,509 - INFO - Attempting full API creation for user_yxcae8b9_4
+2025-08-20 23:54:56,509 - INFO - Creating account: user_yxcae8b9_4
+2025-08-20 23:54:56,883 - INFO - Guest token obtained successfully
+2025-08-20 23:54:56,883 - ERROR - Error creating account user_yxcae8b9_4: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:56,884 - WARNING - API creation failed for user_yxcae8b9_4: XSignupAPI.start_signup_flow() takes 1 positional argument but 2 were given
+2025-08-20 23:54:56,885 - INFO - Account #4 template created: user_yxcae8b9_4
+2025-08-20 23:54:57,923 - INFO - Batch 1 completed: 5 accounts
+2025-08-20 23:54:57,923 - INFO - Waiting 58s before next batch...
+2025-08-20 23:55:58,992 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:57:13,107 - ERROR - Error loading config: stat: path should be string, bytes, os.PathLike or integer, not dict
+2025-08-20 23:57:25,728 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:57:25,728 - INFO - Creating account: testuser_81038
+2025-08-20 23:57:26,108 - INFO - Guest token obtained successfully
+2025-08-20 23:57:26,580 - INFO - Signup flow started successfully
+2025-08-20 23:57:26,837 - ERROR - Failed to submit signup data: 400
+2025-08-20 23:57:26,838 - ERROR - Response: {"errors":[{"code":366,"message":"Required input 'Signup' not provided. g;175572344656748700:-1755723446965:1YibyQGRRtTzrfAtDG8kerzn:0"}]}
+2025-08-20 23:57:59,662 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:57:59,664 - INFO - Creating account: testuser_25768
+2025-08-20 23:58:00,110 - INFO - Guest token obtained successfully
+2025-08-20 23:58:00,735 - INFO - Signup flow started successfully
+2025-08-20 23:58:00,921 - ERROR - Failed to submit signup data: 400
+2025-08-20 23:58:00,921 - ERROR - Response: {"errors":[{"code":366,"message":"Required input 'Signup' not provided. g;175572348057067423:-1755723480992:wJNOnxVxiFBCabvKSn8wRbtd:0"}]}
+2025-08-20 23:58:16,489 - INFO - Loaded proxy: 45.158.61.63:46130
+2025-08-20 23:58:16,491 - INFO - Creating account: testuser_83317
+2025-08-20 23:58:16,939 - INFO - Guest token obtained successfully
+2025-08-20 23:58:17,483 - INFO - Signup flow started successfully
+2025-08-20 23:58:17,667 - ERROR - Failed to submit signup data: 400
+2025-08-20 23:58:17,667 - ERROR - Response: {"errors":[{"code":366,"message":"Required input 'Signup' not provided. g;175572349740512532:-1755723497828:CRLvI9sGnzyPWb3fVTKJKwLl:0"}]}

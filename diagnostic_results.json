@@ -1,0 +1,1257 @@
+{
+  "step1_connectivity": true,
+  "step2_guest_token": "1958269234166821373",
+  "step3_signup_flow": {
+    "flow_token": "g;175572274295651343:-1755722743515:IPWT53e775w4l0L5Aagi5pYX:0",
+    "subtasks": [
+      "SignupSSOSubtask",
+      "SignupSingleSignOnFailedNotification",
+      "SignupGoogleSSOSubtask",
+      "SignupAppleSSOSubtask",
+      "WelcomeFlowStartSsoOpenLinkToSignupGoogleSSOSubtask",
+      "WelcomeFlowStartSsoOpenLinkToSignupAppleSSOSubtask",
+      "Signup",
+      "SignupSettingsListEmail",
+      "SignupSettingsListPhone",
+      "SignupReview",
+      "ArkosePhone",
+      "ArkoseEmail",
+      "PhoneVerificationAlert",
+      "DidNotReceiveSMSDialog",
+      "PhoneVerification",
+      "DidNotReceiveEmailDialog",
+      "EmailVerification",
+      "InvalidBirthdayAlert"
+    ],
+    "headers": {
+      "authorization": "Bearer AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA",
+      "content-type": "application/json",
+      "x-guest-token": "1958269234166821373"
+    },
+    "full_response": {
+      "flow_token": "g;175572274295651343:-1755722743515:IPWT53e775w4l0L5Aagi5pYX:0",
+      "status": "success",
+      "subtasks": [
+        {
+          "subtask_id": "SignupSSOSubtask",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22SignupSSOSubtask%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "SignupSSOSubtask",
+                "action": "impression"
+              }
+            }
+          ],
+          "settings_list": {
+            "secondary_text": {
+              "text": "By signing up, you agree to the Terms of Service and Privacy Policy, including Cookie Use. ",
+              "entities": [
+                {
+                  "from_index": 32,
+                  "to_index": 48,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "tos_link",
+                    "url": "https://twitter.com/tos"
+                  }
+                },
+                {
+                  "from_index": 53,
+                  "to_index": 67,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "privacy_link",
+                    "url": "https://twitter.com/privacy"
+                  }
+                },
+                {
+                  "from_index": 79,
+                  "to_index": 89,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "cookie_link",
+                    "url": "https://support.twitter.com/articles/20170514"
+                  }
+                }
+              ]
+            },
+            "settings": [
+              {
+                "value_type": "button",
+                "value_identifier": "google_sso_button",
+                "value_data": {
+                  "button": {
+                    "navigation_link": {
+                      "link_type": "subtask",
+                      "link_id": "google_sso",
+                      "label": "Continue with Google",
+                      "subtask_id": "WelcomeFlowStartSsoOpenLinkToSignupGoogleSSOSubtask"
+                    },
+                    "style": "brand",
+                    "icon": {
+                      "icon": "logo_google_g_color"
+                    },
+                    "preferred_size": "normal"
+                  }
+                }
+              },
+              {
+                "value_type": "button",
+                "value_identifier": "apple_sso_button",
+                "value_data": {
+                  "button": {
+                    "navigation_link": {
+                      "link_type": "subtask",
+                      "link_id": "apple_id",
+                      "label": "Continue with Apple",
+                      "subtask_id": "WelcomeFlowStartSsoOpenLinkToSignupAppleSSOSubtask"
+                    },
+                    "style": "brand",
+                    "icon": {
+                      "icon": "logo_apple"
+                    },
+                    "preferred_size": "normal"
+                  }
+                }
+              },
+              {
+                "value_type": "separator",
+                "value_identifier": "separator",
+                "value_data": {
+                  "separator": {
+                    "label": {
+                      "text": "or",
+                      "entities": []
+                    }
+                  }
+                }
+              },
+              {
+                "value_type": "button",
+                "value_identifier": "signup",
+                "value_data": {
+                  "button": {
+                    "navigation_link": {
+                      "link_type": "subtask",
+                      "link_id": "signup",
+                      "label": "Create account",
+                      "subtask_id": "Signup"
+                    },
+                    "style": "primary",
+                    "preferred_size": "normal"
+                  }
+                }
+              }
+            ],
+            "detail_text": {
+              "text": "Have an account already? Log in",
+              "entities": [
+                {
+                  "from_index": 25,
+                  "to_index": 31,
+                  "navigation_link": {
+                    "link_type": "web_link",
+                    "link_id": "open_web_link",
+                    "label": "login",
+                    "url": "https://www.twitter.com/i/flow/login"
+                  }
+                }
+              ]
+            },
+            "style": "step",
+            "header": {
+              "primary_text": {
+                "text": "Join X today",
+                "entities": []
+              }
+            },
+            "navigation_style": "hide",
+            "horizontal_style": "compact"
+          },
+          "subtask_back_navigation": "cancel_flow"
+        },
+        {
+          "subtask_id": "SignupSingleSignOnFailedNotification",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22SignupSingleSignOnFailedNotification%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "SignupSingleSignOnFailedNotification",
+                "action": "impression"
+              }
+            }
+          ],
+          "in_app_notification": {
+            "message": {
+              "text": "Something went wrong. Please try again.",
+              "entities": []
+            },
+            "wait_time_ms": 1000,
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "next_link",
+              "label": "Next",
+              "subtask_id": "SignupSSOSubtask"
+            }
+          }
+        },
+        {
+          "subtask_id": "SignupGoogleSSOSubtask",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22SignupGoogleSSOSubtask%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "SignupGoogleSSOSubtask",
+                "action": "impression"
+              }
+            }
+          ],
+          "single_sign_on": {
+            "provider": "google",
+            "scopes": [
+              "openid",
+              "email",
+              "profile"
+            ],
+            "state": "d8UTocvFWHZc_GYkripu8o3NwqXOBp5LeRXS9KXK6PP",
+            "next_link": {
+              "link_type": "task",
+              "link_id": "next_link"
+            },
+            "fail_link": {
+              "link_type": "subtask",
+              "link_id": "fail_link",
+              "subtask_id": "SignupSingleSignOnFailedNotification"
+            },
+            "cancel_link": {
+              "link_type": "subtask",
+              "link_id": "cancel_link",
+              "subtask_id": "SignupSSOSubtask"
+            }
+          },
+          "subtask_back_navigation": "cancel_flow"
+        },
+        {
+          "subtask_id": "SignupAppleSSOSubtask",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22SignupAppleSSOSubtask%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "SignupAppleSSOSubtask",
+                "action": "impression"
+              }
+            }
+          ],
+          "single_sign_on": {
+            "provider": "apple",
+            "scopes": [
+              "email",
+              "name"
+            ],
+            "state": "knUv6CHYOv11BhY-eCj4_Bk6OFy7IefkenNPL1Tg7Y9",
+            "next_link": {
+              "link_type": "task",
+              "link_id": "next_link"
+            },
+            "fail_link": {
+              "link_type": "subtask",
+              "link_id": "fail_link",
+              "subtask_id": "SignupSingleSignOnFailedNotification"
+            },
+            "cancel_link": {
+              "link_type": "subtask",
+              "link_id": "cancel_link",
+              "subtask_id": "SignupSSOSubtask"
+            }
+          },
+          "subtask_back_navigation": "cancel_flow"
+        },
+        {
+          "subtask_id": "WelcomeFlowStartSsoOpenLinkToSignupGoogleSSOSubtask",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22WelcomeFlowStartSsoOpenLinkToSignupGoogleSSOSubtask%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "WelcomeFlowStartSsoOpenLinkToSignupGoogleSSOSubtask",
+                "action": "impression"
+              }
+            }
+          ],
+          "open_link": {
+            "link": {
+              "link_type": "subtask",
+              "link_id": "welcome_flow_start_sso_to_google_sso_open_link",
+              "subtask_id": "SignupGoogleSSOSubtask"
+            },
+            "onboarding_callback_path": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22WelcomeFlowStartSsoOpenLinkToSignupGoogleSSOSubtask%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22welcome%22%2C%22signup_event_type%22%3A%7B%22value%22%3A0%2C%22name%22%3A%22StartSignup%22%2C%22annotations%22%3A%7B%7D%7D%7D%7D%5D%7D"
+          }
+        },
+        {
+          "subtask_id": "WelcomeFlowStartSsoOpenLinkToSignupAppleSSOSubtask",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22WelcomeFlowStartSsoOpenLinkToSignupAppleSSOSubtask%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "WelcomeFlowStartSsoOpenLinkToSignupAppleSSOSubtask",
+                "action": "impression"
+              }
+            }
+          ],
+          "open_link": {
+            "link": {
+              "link_type": "subtask",
+              "link_id": "welcome_flow_start_sso_to_apple_id_open_link",
+              "subtask_id": "SignupAppleSSOSubtask"
+            },
+            "onboarding_callback_path": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22WelcomeFlowStartSsoOpenLinkToSignupAppleSSOSubtask%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22welcome%22%2C%22signup_event_type%22%3A%7B%22value%22%3A0%2C%22name%22%3A%22StartSignup%22%2C%22annotations%22%3A%7B%7D%7D%7D%7D%5D%7D"
+          }
+        },
+        {
+          "subtask_id": "Signup",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22Signup%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%2C%22signup_event_type%22%3A%7B%22value%22%3A0%2C%22name%22%3A%22StartSignup%22%2C%22annotations%22%3A%7B%7D%7D%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "Signup",
+                "element": "StartSignup",
+                "action": "impression"
+              }
+            },
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22Signup%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "Signup",
+                "action": "impression"
+              }
+            }
+          ],
+          "sign_up": {
+            "primary_text": "Create your account",
+            "name_hint": "Name",
+            "phone_hint": "Phone",
+            "email_hint": "Email",
+            "phone_email_hint": "Phone number or email address",
+            "birthday_hint": "Date of birth",
+            "birthday_explanation": "This will not be shown publicly. Confirm your own age, even if this account is for a business, a pet, or something else.",
+            "use_phone_text": "Use phone instead",
+            "use_email_text": "Use email instead",
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "next_link",
+              "label": "Next",
+              "subtask_id": "SignupSettingsListPhone"
+            },
+            "js_instrumentation": {
+              "url": "https://twitter.com/i/js_inst?native=true"
+            },
+            "ignore_birthday": false,
+            "use_device_prefill": false,
+            "email_next_link": {
+              "link_type": "subtask",
+              "link_id": "email_next_link",
+              "label": "Next",
+              "subtask_id": "SignupSettingsListEmail"
+            },
+            "password_hint": "Password",
+            "birthday_type": "none",
+            "allowed_identifiers": "phone_then_email"
+          },
+          "subtask_back_navigation": "cancel_flow"
+        },
+        {
+          "subtask_id": "SignupSettingsListEmail",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22SignupSettingsListEmail%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "SignupSettingsListEmail",
+                "action": "impression"
+              }
+            }
+          ],
+          "settings_list": {
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "next_link",
+              "label": "Next",
+              "subtask_id": "ArkoseEmail"
+            },
+            "primary_text": {
+              "text": "Customize your experience",
+              "entities": []
+            },
+            "settings": [
+              {
+                "primary_text": {
+                  "text": "Get more out of X",
+                  "entities": []
+                },
+                "value_type": "static_text"
+              },
+              {
+                "primary_text": {
+                  "text": "Receive email about your X activity and recommendations.",
+                  "entities": []
+                },
+                "value_type": "boolean",
+                "value_identifier": "allow_emails_about_activity",
+                "value_data": {
+                  "boolean_data": {
+                    "initial_value": false
+                  }
+                }
+              },
+              {
+                "primary_text": {
+                  "text": "Connect with people you know",
+                  "entities": []
+                },
+                "value_type": "static_text"
+              },
+              {
+                "primary_text": {
+                  "text": "Let others find your X account by your email address.",
+                  "entities": []
+                },
+                "value_type": "boolean",
+                "value_identifier": "find_by_email",
+                "value_data": {
+                  "boolean_data": {
+                    "initial_value": false
+                  }
+                }
+              },
+              {
+                "primary_text": {
+                  "text": "Personalized ads",
+                  "entities": []
+                },
+                "value_type": "static_text"
+              },
+              {
+                "primary_text": {
+                  "text": "You will always see ads on X based on your X activity. When this setting is enabled, X may further personalize ads from X advertisers, on and off X, by combining your X activity with other online activity and information from our partners.",
+                  "entities": []
+                },
+                "value_type": "boolean",
+                "value_identifier": "personalize_ads",
+                "value_data": {
+                  "boolean_data": {
+                    "initial_value": false
+                  }
+                }
+              }
+            ],
+            "detail_text": {
+              "text": "By signing up, you agree to our Terms, Privacy Policy, and Cookie Use. X may use your contact information, including your email address and phone number for purposes outlined in our Privacy Policy. Learn more",
+              "entities": [
+                {
+                  "from_index": 32,
+                  "to_index": 37,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "tos_link",
+                    "url": "https://twitter.com/tos#new"
+                  }
+                },
+                {
+                  "from_index": 39,
+                  "to_index": 53,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "privacy_link",
+                    "url": "https://twitter.com/privacy"
+                  }
+                },
+                {
+                  "from_index": 59,
+                  "to_index": 69,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "cookie_link",
+                    "url": "https://support.twitter.com/articles/20170514"
+                  }
+                },
+                {
+                  "from_index": 198,
+                  "to_index": 208,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "privacy_link",
+                    "url": "https://twitter.com/privacy"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "subtask_id": "SignupSettingsListPhone",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22SignupSettingsListPhone%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "SignupSettingsListPhone",
+                "action": "impression"
+              }
+            }
+          ],
+          "settings_list": {
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "next_link",
+              "label": "Next",
+              "subtask_id": "ArkosePhone"
+            },
+            "primary_text": {
+              "text": "Customize your experience",
+              "entities": []
+            },
+            "settings": [
+              {
+                "primary_text": {
+                  "text": "Connect with people you know",
+                  "entities": []
+                },
+                "value_type": "static_text"
+              },
+              {
+                "primary_text": {
+                  "text": "Let others find your X account by your phone number.",
+                  "entities": []
+                },
+                "value_type": "boolean",
+                "value_identifier": "find_by_phone",
+                "value_data": {
+                  "boolean_data": {
+                    "initial_value": false
+                  }
+                }
+              },
+              {
+                "primary_text": {
+                  "text": "Personalized ads",
+                  "entities": []
+                },
+                "value_type": "static_text"
+              },
+              {
+                "primary_text": {
+                  "text": "You will always see ads on X based on your X activity. When this setting is enabled, X may further personalize ads from X advertisers, on and off X, by combining your X activity with other online activity and information from our partners.",
+                  "entities": []
+                },
+                "value_type": "boolean",
+                "value_identifier": "personalize_ads",
+                "value_data": {
+                  "boolean_data": {
+                    "initial_value": false
+                  }
+                }
+              }
+            ],
+            "detail_text": {
+              "text": "By signing up, you agree to our Terms, Privacy Policy, and Cookie Use. X may use your contact information, including your email address and phone number for purposes outlined in our Privacy Policy. Learn more",
+              "entities": [
+                {
+                  "from_index": 32,
+                  "to_index": 37,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "tos_link",
+                    "url": "https://twitter.com/tos#new"
+                  }
+                },
+                {
+                  "from_index": 39,
+                  "to_index": 53,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "privacy_link",
+                    "url": "https://twitter.com/privacy"
+                  }
+                },
+                {
+                  "from_index": 59,
+                  "to_index": 69,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "cookie_link",
+                    "url": "https://support.twitter.com/articles/20170514"
+                  }
+                },
+                {
+                  "from_index": 198,
+                  "to_index": 208,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "privacy_link",
+                    "url": "https://twitter.com/privacy"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "subtask_id": "SignupReview",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22SignupReview%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "SignupReview",
+                "action": "impression"
+              }
+            }
+          ],
+          "sign_up_review": {
+            "phone_next_link": {
+              "link_type": "subtask",
+              "link_id": "signup_with_phone_next_link",
+              "label": "Sign up",
+              "subtask_id": "ArkosePhone"
+            },
+            "email_next_link": {
+              "link_type": "subtask",
+              "link_id": "signup_with_email_next_link",
+              "label": "Sign up",
+              "subtask_id": "ArkoseEmail"
+            },
+            "name_edit_link": {
+              "link_type": "subtask",
+              "link_id": "name_edit_link",
+              "subtask_navigation_context": {
+                "action": "select_name"
+              },
+              "subtask_id": "Signup"
+            },
+            "phone_edit_link": {
+              "link_type": "subtask",
+              "link_id": "phone_edit_link",
+              "subtask_navigation_context": {
+                "action": "select_phone"
+              },
+              "subtask_id": "Signup"
+            },
+            "email_edit_link": {
+              "link_type": "subtask",
+              "link_id": "email_edit_link",
+              "subtask_navigation_context": {
+                "action": "select_email"
+              },
+              "subtask_id": "Signup"
+            },
+            "birthday_edit_link": {
+              "link_type": "subtask",
+              "link_id": "birthday_edit_link",
+              "subtask_navigation_context": {
+                "action": "select_birthday"
+              },
+              "subtask_id": "Signup"
+            },
+            "invalid_birthday_link": {
+              "link_type": "subtask",
+              "link_id": "invalid_birthday_link",
+              "label": "Invalid Birthday",
+              "suppress_client_events": true,
+              "subtask_id": "InvalidBirthdayAlert"
+            },
+            "name": {
+              "subtask_data_reference": {
+                "key": "name",
+                "subtask_id": "Signup"
+              }
+            },
+            "phone_number": {
+              "subtask_data_reference": {
+                "key": "phone_number",
+                "subtask_id": "Signup"
+              }
+            },
+            "email": {
+              "subtask_data_reference": {
+                "key": "email",
+                "subtask_id": "Signup"
+              }
+            },
+            "birthday": {
+              "subtask_data_reference": {
+                "key": "birthday",
+                "subtask_id": "Signup"
+              }
+            },
+            "primary_text": "Create your account",
+            "birthday_requirement": {
+              "day": 19,
+              "month": 8,
+              "year": 2012
+            },
+            "detail_text": {
+              "text": "By signing up, you agree to our Terms, Privacy Policy, and Cookie Use. X may use your contact information, including your email address and phone number for purposes outlined in our Privacy Policy. Learn more",
+              "entities": [
+                {
+                  "from_index": 32,
+                  "to_index": 37,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "tos_link",
+                    "url": "https://twitter.com/tos#new"
+                  }
+                },
+                {
+                  "from_index": 39,
+                  "to_index": 53,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "privacy_link",
+                    "url": "https://twitter.com/privacy"
+                  }
+                },
+                {
+                  "from_index": 59,
+                  "to_index": 69,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "cookie_link",
+                    "url": "https://support.twitter.com/articles/20170514"
+                  }
+                },
+                {
+                  "from_index": 198,
+                  "to_index": 208,
+                  "navigation_link": {
+                    "link_type": "chromeless_web_link",
+                    "link_id": "privacy_link",
+                    "url": "https://twitter.com/privacy"
+                  }
+                }
+              ]
+            },
+            "birthday_type": "none",
+            "ignore_birthday": false,
+            "name_hint": "Name",
+            "phone_hint": "Phone",
+            "email_hint": "Email",
+            "birthday_hint": "Date of birth"
+          }
+        },
+        {
+          "subtask_id": "ArkosePhone",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22ArkosePhone%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "ArkosePhone",
+                "action": "impression"
+              }
+            }
+          ],
+          "subtask_back_navigation": "cancel_flow",
+          "web_modal": {
+            "url": "https://mobile.twitter.com/i/ocf_arkose_challenge?webKey=arkose_challenge_signup_web_prod&mobileKey=arkose_challenge_signup_mobile_prod&verifyOnChallengeCompleted=true&flowToken=g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0&data=pxohlOLMRG8KRqG5.l2qe4ZJZmJ%2Bx%2BKTvTCV5fF8KzlHKUhDyPBxEbt%2B7atey4SC9l6nuu1kyfSqO0p826eKw93XQGyNc3udMdgg4zAIODLlIQhmlkvls1hklKTWnAxzZdbuq7%2BxMorsQQCm1ZzWpL9Gj5TMGhIx8gGGFdocjtu%2F7IOdppQ9CmAGNuo4QI540xgnXftHiNbK6T57t09a1hcd%2BMFtj06gbVkmgpqJIL4idUNDcqwY2KcunjB%2BuQeJCOKsjHW9BHsE%2FYGsRKU4CAfBe%2Fy12R0z5RUCTA23Qn6B%2BFqxWhB%2FtzPqCcXwetMsccfXZzlAAigpVDCi5OLPa4ND2bFQOufy2dDp57MbpbUQ19Z36PunEuVrBGrOJyhk%3D",
+            "style": "full_screen",
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "signup_with_phone_next_link",
+              "subtask_id": "PhoneVerificationAlert"
+            },
+            "fail_link": {
+              "link_type": "abort",
+              "link_id": "cancel_link"
+            }
+          }
+        },
+        {
+          "subtask_id": "ArkoseEmail",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22ArkoseEmail%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "ArkoseEmail",
+                "action": "impression"
+              }
+            }
+          ],
+          "subtask_back_navigation": "cancel_flow",
+          "web_modal": {
+            "url": "https://mobile.twitter.com/i/ocf_arkose_challenge?webKey=arkose_challenge_signup_web_prod&mobileKey=arkose_challenge_signup_mobile_prod&data=pxohlOLMRG8KRqG5.l2qe4ZJZmJ%2Bx%2BKTvTCV5fF8KzlHKUhDyPBxEbt%2B7atey4SC9l6nuu1kyfSqO0p826eKw93XQGyNc3udMdgg4zAIODLlIQhmlkvls1hklKTWnAxzZdbuq7%2BxMorsQQCm1ZzWpL9Gj5TMGhIx8gGGFdocjtu%2F7IOdppQ9CmAGNuo4QI540xgnXftHiNbK6T57t09a1hcd%2BMFtj06gbVkmgpqJIL4idUNDcqwY2KcunjB%2BuQeJCOKsjHW9BHsE%2FYGsRKU4CAfBe%2Fy12R0z5RUCTA23Qn6B%2BFqxWhB%2FtzPqCcXwetMsccfXZzlAAigpVDCi5OLPa4ND2bFQOufy2dDp57MbpbUQ19Z36PunEuVrBGrOJyhk%3D",
+            "style": "full_screen",
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "signup_with_email_next_link",
+              "subtask_id": "EmailVerification"
+            },
+            "fail_link": {
+              "link_type": "abort",
+              "link_id": "cancel_link"
+            }
+          }
+        },
+        {
+          "subtask_id": "PhoneVerificationAlert",
+          "alert_dialog": {
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "next_link",
+              "label": "OK",
+              "subtask_id": "PhoneVerification"
+            },
+            "primary_text": {
+              "text": "Verify phone",
+              "entities": []
+            },
+            "secondary_text": {
+              "text": "We'll text your verification code to . Standard SMS fees may apply.",
+              "entities": [
+                {
+                  "from_index": 37,
+                  "to_index": 37,
+                  "subtask_data_reference": {
+                    "key": "phone_number",
+                    "subtask_id": "Signup"
+                  }
+                }
+              ]
+            },
+            "cancel_link": {
+              "link_type": "subtask",
+              "link_id": "cancel_link",
+              "label": "Edit",
+              "subtask_navigation_context": {
+                "action": "select_phone"
+              },
+              "subtask_id": "Signup"
+            }
+          },
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22PhoneVerificationAlert%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "PhoneVerificationAlert",
+                "action": "impression"
+              }
+            }
+          ]
+        },
+        {
+          "subtask_id": "DidNotReceiveSMSDialog",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22DidNotReceiveSMSDialog%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "DidNotReceiveSMSDialog",
+                "action": "impression"
+              }
+            }
+          ],
+          "menu_dialog": {
+            "primary_text": {
+              "text": "Didn’t receive SMS?",
+              "entities": []
+            },
+            "primary_action_links": [
+              {
+                "link_type": "subtask",
+                "link_id": "sms_link",
+                "label": "Resend SMS",
+                "subtask_navigation_context": {
+                  "action": "resend_sms"
+                },
+                "subtask_id": "PhoneVerification"
+              },
+              {
+                "link_type": "web_link_and_abort",
+                "link_id": "open_web_link",
+                "label": "Use email instead",
+                "url": "https://twitter.com/i/flow/signup"
+              }
+            ],
+            "cancel_link": {
+              "link_type": "subtask",
+              "link_id": "cancel_link",
+              "label": "Cancel",
+              "subtask_navigation_context": {
+                "action": "cancel_phone_dialog"
+              },
+              "subtask_id": "PhoneVerification"
+            },
+            "dismiss_link": {
+              "link_type": "subtask",
+              "link_id": "dismiss_link",
+              "subtask_navigation_context": {
+                "action": "dismiss_phone_dialog"
+              },
+              "subtask_id": "PhoneVerification"
+            }
+          }
+        },
+        {
+          "subtask_id": "PhoneVerification",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22PhoneVerification%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "PhoneVerification",
+                "action": "impression"
+              }
+            }
+          ],
+          "phone_verification": {
+            "primary_text": {
+              "text": "We sent you a code",
+              "entities": []
+            },
+            "secondary_text": {
+              "text": "Enter it below to verify .",
+              "entities": [
+                {
+                  "from_index": 25,
+                  "to_index": 25,
+                  "subtask_data_reference": {
+                    "key": "phone_number",
+                    "subtask_id": "Signup"
+                  }
+                }
+              ]
+            },
+            "detail_text": {
+              "text": "Didn't receive SMS?",
+              "entities": [
+                {
+                  "from_index": 0,
+                  "to_index": 19,
+                  "navigation_link": {
+                    "link_type": "subtask",
+                    "link_id": "resend_phone_verification_link",
+                    "subtask_id": "DidNotReceiveSMSDialog"
+                  }
+                }
+              ]
+            },
+            "hint_text": "Verification code",
+            "phone_number": {
+              "subtask_data_reference": {
+                "key": "phone_number",
+                "subtask_id": "Signup"
+              }
+            },
+            "next_link": {
+              "link_type": "task",
+              "link_id": "next_link",
+              "label": "Next"
+            },
+            "fail_link": {
+              "link_type": "subtask",
+              "link_id": "fail_link",
+              "subtask_navigation_context": {
+                "action": "select_email"
+              },
+              "subtask_id": "Signup"
+            },
+            "cancel_link": {
+              "link_type": "subtask",
+              "link_id": "cancel_link",
+              "label": "Use email instead",
+              "subtask_id": "Signup"
+            },
+            "auto_verify_hint_text": "Waiting for SMS to arrive...",
+            "send_via_voice": false
+          }
+        },
+        {
+          "subtask_id": "DidNotReceiveEmailDialog",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22DidNotReceiveEmailDialog%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "DidNotReceiveEmailDialog",
+                "action": "impression"
+              }
+            }
+          ],
+          "menu_dialog": {
+            "primary_text": {
+              "text": "Didn’t receive email?",
+              "entities": []
+            },
+            "primary_action_links": [
+              {
+                "link_type": "subtask",
+                "link_id": "email_link",
+                "label": "Resend email",
+                "subtask_navigation_context": {
+                  "action": "resend_email"
+                },
+                "subtask_id": "EmailVerification"
+              },
+              {
+                "link_type": "web_link_and_abort",
+                "link_id": "open_web_link",
+                "label": "Use phone instead",
+                "url": "https://twitter.com/i/flow/signup"
+              }
+            ],
+            "cancel_link": {
+              "link_type": "subtask",
+              "link_id": "cancel_link",
+              "label": "Cancel",
+              "subtask_navigation_context": {
+                "action": "cancel_email_dialog"
+              },
+              "subtask_id": "EmailVerification"
+            },
+            "dismiss_link": {
+              "link_type": "subtask",
+              "link_id": "dismiss_link",
+              "subtask_navigation_context": {
+                "action": "dismiss_email_dialog"
+              },
+              "subtask_id": "EmailVerification"
+            }
+          }
+        },
+        {
+          "subtask_id": "EmailVerification",
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22EmailVerification%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "EmailVerification",
+                "action": "impression"
+              }
+            }
+          ],
+          "email_verification": {
+            "primary_text": {
+              "text": "We sent you a code",
+              "entities": []
+            },
+            "secondary_text": {
+              "text": "Enter it below to verify .",
+              "entities": [
+                {
+                  "from_index": 25,
+                  "to_index": 25,
+                  "subtask_data_reference": {
+                    "key": "email",
+                    "subtask_id": "Signup"
+                  }
+                }
+              ]
+            },
+            "detail_text": {
+              "text": "Didn't receive email?",
+              "entities": [
+                {
+                  "from_index": 0,
+                  "to_index": 21,
+                  "navigation_link": {
+                    "link_type": "subtask",
+                    "link_id": "resend_email_verification_link",
+                    "subtask_id": "DidNotReceiveEmailDialog"
+                  }
+                }
+              ]
+            },
+            "hint_text": "Verification code",
+            "email": {
+              "subtask_data_reference": {
+                "key": "email",
+                "subtask_id": "Signup"
+              }
+            },
+            "name": {
+              "subtask_data_reference": {
+                "key": "name",
+                "subtask_id": "Signup"
+              }
+            },
+            "next_link": {
+              "link_type": "task",
+              "link_id": "next_link",
+              "label": "Next"
+            },
+            "fail_link": {
+              "link_type": "subtask",
+              "link_id": "fail_link",
+              "subtask_navigation_context": {
+                "action": "select_phone"
+              },
+              "subtask_id": "Signup"
+            },
+            "cancel_link": {
+              "link_type": "subtask",
+              "link_id": "cancel_link",
+              "label": "Use phone instead",
+              "subtask_id": "Signup"
+            },
+            "verification_status_polling_enabled": false
+          }
+        },
+        {
+          "subtask_id": "InvalidBirthdayAlert",
+          "alert_dialog_suppress_client_events": {
+            "next_link": {
+              "link_type": "subtask",
+              "link_id": "next_link",
+              "label": "Close",
+              "subtask_navigation_context": {
+                "action": "clear"
+              },
+              "is_destructive": true,
+              "suppress_client_events": true,
+              "subtask_id": "Signup"
+            },
+            "primary_text": {
+              "text": "Can't complete your signup right now.",
+              "entities": []
+            },
+            "dismiss_link": {
+              "link_type": "subtask",
+              "link_id": "dismiss_link",
+              "subtask_navigation_context": {
+                "action": "clear"
+              },
+              "is_destructive": true,
+              "suppress_client_events": true,
+              "subtask_id": "Signup"
+            }
+          },
+          "callbacks": [
+            {
+              "trigger": "impression",
+              "endpoint": "callback.json?product=metric-tracking&identifier=generic-metric-tracking-cb&params=%7B%22data%22%3A%5B%7B%22dataset%22%3A%22signup_events%22%2C%22signup_event_data%22%3A%7B%22subtask_id%22%3A%22InvalidBirthdayAlert%22%2C%22flow_token%22%3A%22g%3B175572274295651343%3A-1755722743515%3AIPWT53e775w4l0L5Aagi5pYX%3A0%22%2C%22flow_name%22%3A%22signup%22%2C%22flow_start_location%22%3A%22manual_link%22%2C%22signup_flow_name%22%3A%22signup%22%7D%7D%5D%7D"
+            },
+            {
+              "trigger": "impression",
+              "scribe_config": {
+                "page": "onboarding",
+                "section": "signup",
+                "component": "InvalidBirthdayAlert",
+                "action": "impression"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "step4_email_creation": {
+    "email": "clzwfuqs@guerrillamailblock.com",
+    "service": "guerrillamail",
+    "session_id": "2gle20jpf7f5i5hs3hpbm7ua0l",
+    "created_at": 1755722744.3786812
+  },
+  "step5_subtask_test": null,
+  "step6_email_verification": null,
+  "step7_code_submission": null,
+  "overall_success": false
+}

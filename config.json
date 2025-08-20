@@ -1,0 +1,29 @@
+{
+  "proxies": [
+    "45.158.61.63:46130:RQQ6C0VF:MZH4VXZU"
+  ],
+  "settings": {
+    "delay_between_requests": 2,
+    "max_retries": 3,
+    "timeout": 30,
+    "accounts_per_proxy": 5,
+    "use_captcha_solver": true,
+    "captcha_service": "2captcha"
+  },
+  "email_providers": [
+    {
+      "name": "tempmail",
+      "api_key": "",
+      "enabled": true
+    },
+    {
+      "name": "guerrillamail",
+      "enabled": true
+    }
+  ],
+  "x_api_endpoints": {
+    "signup_flow": "https://x.com/i/api/1.1/onboarding/task.json",
+    "create_tweet": "https://x.com/i/api/graphql/mGOM24dT4fPg08ByvrpP2A/CreateTweet",
+    "guest_token": "https://api.x.com/1.1/guest/activate.json"
+  }
+}

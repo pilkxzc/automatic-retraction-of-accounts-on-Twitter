@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-08-20T23:54:57.923155",
+  "accounts_created": 5,
+  "failed_attempts": 0,
+  "success_rate": 100.0,
+  "accounts": [
+    {
+      "username": "user_45qp5gid_1",
+      "email": "user_45qp5gid@yahoo.com",
+      "status": "template_ready",
+      "created_at": "2025-08-20T20:54:50.137967+00:00"
+    },
+    {
+      "username": "user_yxcae8b9_4",
+      "email": "user_yxcae8b9@yahoo.com",
+      "status": "template_ready",
+      "created_at": "2025-08-20T20:54:56.885014+00:00"
+    },
+    {
+      "username": "user_bg8f189v_2",
+      "email": "user_bg8f189v@yahoo.com",
+      "status": "template_ready",
+      "created_at": "2025-08-20T20:54:52.896222+00:00"
+    },
+    {
+      "username": "user_gwgwmupe_3",
+      "email": "user_gwgwmupe@yahoo.com",
+      "status": "template_ready",
+      "created_at": "2025-08-20T20:54:53.986925+00:00"
+    },
+    {
+      "username": "user_3506tcez_0",
+      "email": "user_3506tcez@gmail.com",
+      "status": "template_ready",
+      "created_at": "2025-08-20T20:54:48.864620+00:00"
+    }
+  ]
+}
